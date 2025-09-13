@@ -1,0 +1,3 @@
+payrun_id,employee_id,period_start,period_end,gross_pay,total_deductions,net_pay,created_at
+PR202509-E001-aaa338,E001,2025-09-01,2025-09-30,32000.0,3300.0,28700.0,2025-09-05 05:56:55
+PR202509-E002-51030b,E002,2025-09-01,2025-09-30,24000.0,1900.0,22100.0,2025-09-05 05:56:55
